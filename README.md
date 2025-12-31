@@ -14,7 +14,14 @@ This is basically my digital business card - a place to showcase my work, experi
 
 ## Tech stack
 
-Just vanilla HTML, CSS, and JavaScript. No frameworks, no build process, no dependencies. Kept it simple so it's fast and easy to maintain.
+Just vanilla HTML, CSS, and JavaScript. No frameworks, no build process, no dependencies.
+
+**Why no framework?** This is a static portfolio site - mostly content, some smooth scrolling, and a mobile menu. I don't need React, Vue, or any of that. Adding a framework would mean:
+- Slower load times (framework overhead)
+- More complexity (build tools, dependencies)
+- Over-engineering for what's essentially a fancy business card
+
+Sometimes the right tool is the simplest one. This loads fast, works everywhere, and I can update it in seconds without dealing with npm or webpack. If I need more interactivity later, I'll add it. But for now, vanilla JS does everything I need.
 
 ## Setup
 
@@ -59,7 +66,9 @@ Pretty straightforward.
 
 The site is designed to be employer-friendly - everything is framed around professional development and continuous learning. Projects are presented as technical work and skill-building, not "side projects" that might raise eyebrows.
 
-The applications section is set up as a dashboard where I can showcase the apps I build. It's ready to go, just needs the actual app links added.
+The applications section is set up as a dashboard where I can showcase the apps I build. It's ready to go, just needs the actual app links added. 
+
+And trust me, when I add those apps - they're going to blow your mind. Stay tuned.
 
 ---
 
