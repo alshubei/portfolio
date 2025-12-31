@@ -98,6 +98,108 @@ function validateEmail(email) {
     return re.test(email);
 }
 
+// Language translations
+const translations = {
+    en: {
+        'nav.brand': 'Professional Portfolio',
+        'nav.home': 'Home',
+        'nav.businessCard': 'Business Card',
+        'nav.cv': 'CV',
+        'nav.projects': 'Projects',
+        'nav.applications': 'Applications',
+        'nav.contact': 'Contact',
+        'hero.title': 'Professional Portfolio & CV',
+        'hero.subtitle': 'Software Developer • Technical Professional • Continuous Learner',
+        'hero.description': 'Showcasing professional experience, technical expertise, and ongoing professional development',
+        'hero.button': 'View Profile',
+        'businessCard.title': 'Digital Business Card',
+        'businessCard.name': 'Your Name',
+        'businessCard.titleText': 'Your Title',
+        'businessCard.description': 'Dedicated software professional committed to continuous learning, technical excellence, and professional growth. Passionate about building innovative solutions and contributing to meaningful projects.',
+        'cv.title': 'Curriculum Vitae',
+        'cv.skills': 'Skills',
+        'cv.languages': 'Languages',
+        'cv.education': 'Education',
+        'cv.experience': 'Professional Experience',
+        'cv.achievements': 'Professional Development & Achievements',
+        'cv.download': 'Download CV (PDF)',
+        'projects.title': 'Technical Projects & Professional Development',
+        'projects.intro': 'Projects developed as part of continuous professional development and technical skill enhancement',
+        'applications.title': 'Applications & Tools',
+        'applications.intro': 'Technical applications and tools developed as part of professional development and continuous learning initiatives',
+        'contact.title': 'Get In Touch',
+        'contact.description': 'Open to professional opportunities, technical discussions, and meaningful collaborations. Let\'s connect!',
+        'footer.note': 'Professional portfolio showcasing technical expertise and continuous professional development'
+    },
+    de: {
+        'nav.brand': 'Professionelles Portfolio',
+        'nav.home': 'Startseite',
+        'nav.businessCard': 'Visitenkarte',
+        'nav.cv': 'Lebenslauf',
+        'nav.projects': 'Projekte',
+        'nav.applications': 'Anwendungen',
+        'nav.contact': 'Kontakt',
+        'hero.title': 'Professionelles Portfolio & Lebenslauf',
+        'hero.subtitle': 'Softwareentwickler • Technischer Experte • Kontinuierlicher Lerner',
+        'hero.description': 'Präsentation von Berufserfahrung, technischer Expertise und kontinuierlicher beruflicher Entwicklung',
+        'hero.button': 'Profil ansehen',
+        'businessCard.title': 'Digitale Visitenkarte',
+        'businessCard.name': 'Ihr Name',
+        'businessCard.titleText': 'Ihr Titel',
+        'businessCard.description': 'Engagierter Software-Experte, der sich kontinuierlichem Lernen, technischer Exzellenz und beruflichem Wachstum verschrieben hat. Leidenschaftlich für innovative Lösungen und bedeutungsvolle Projekte.',
+        'cv.title': 'Lebenslauf',
+        'cv.skills': 'Fähigkeiten',
+        'cv.languages': 'Sprachen',
+        'cv.education': 'Bildung',
+        'cv.experience': 'Berufserfahrung',
+        'cv.achievements': 'Berufliche Entwicklung & Erfolge',
+        'cv.download': 'Lebenslauf herunterladen (PDF)',
+        'projects.title': 'Technische Projekte & Berufliche Entwicklung',
+        'projects.intro': 'Projekte, die im Rahmen kontinuierlicher beruflicher Entwicklung und technischer Kompetenzerweiterung entwickelt wurden',
+        'applications.title': 'Anwendungen & Tools',
+        'applications.intro': 'Technische Anwendungen und Tools, die im Rahmen beruflicher Entwicklung und kontinuierlicher Lerninitiativen entwickelt wurden',
+        'contact.title': 'Kontakt aufnehmen',
+        'contact.description': 'Offen für berufliche Möglichkeiten, technische Diskussionen und bedeutungsvolle Kooperationen. Lassen Sie uns in Kontakt treten!',
+        'footer.note': 'Professionelles Portfolio zur Präsentation technischer Expertise und kontinuierlicher beruflicher Entwicklung'
+    }
+};
+
+// Language management
+let currentLang = localStorage.getItem('language') || 'en';
+
+function setLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem('language', lang);
+    document.documentElement.lang = lang;
+    
+    // Update all elements with data-i18n attribute
+    document.querySelectorAll('[data-i18n]').forEach(element => {
+        const key = element.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+            element.textContent = translations[lang][key];
+        }
+    });
+    
+    // Update language switcher button to show the language you can switch TO
+    const langCode = document.querySelector('.lang-code');
+    if (langCode) {
+        const nextLang = lang === 'en' ? 'de' : 'en';
+        langCode.textContent = nextLang.toUpperCase();
+    }
+}
+
+// Language switcher button
+const languageSwitcher = document.querySelector('.language-switcher');
+if (languageSwitcher) {
+    languageSwitcher.addEventListener('click', () => {
+        const newLang = currentLang === 'en' ? 'de' : 'en';
+        setLanguage(newLang);
+    });
+}
+
+// Initialize language on page load
+setLanguage(currentLang);
+
 // Console message
 console.log('%c👋 Welcome to my portfolio!', 'color: #6366f1; font-size: 20px; font-weight: bold;');
 console.log('%cFeel free to explore the code and reach out if you have any questions!', 'color: #6b7280; font-size: 14px;');

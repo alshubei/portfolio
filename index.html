@@ -13,20 +13,26 @@
 <body>
     <nav class="navbar">
         <div class="container">
-            <div class="nav-brand">Professional Portfolio</div>
+            <div class="nav-brand" data-i18n="nav.brand">Professional Portfolio</div>
             <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#business-card">Business Card</a></li>
-                <li><a href="#cv">CV</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#applications">Applications</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#business-card" data-i18n="nav.businessCard">Business Card</a></li>
+                <li><a href="#cv" data-i18n="nav.cv">CV</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#applications" data-i18n="nav.applications">Applications</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="nav-actions">
+                <button class="language-switcher" aria-label="Switch language" title="Switch language">
+                    <span class="lang-icon">🌐</span>
+                    <span class="lang-code">EN</span>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
@@ -35,10 +41,10 @@
         <section id="home" class="hero">
             <div class="container">
                 <div class="hero-content">
-                    <h1 class="hero-title">Professional Portfolio & CV</h1>
-                    <p class="hero-subtitle">Software Developer • Technical Professional • Continuous Learner</p>
-                    <p class="hero-description">Showcasing professional experience, technical expertise, and ongoing professional development</p>
-                    <a href="#business-card" class="btn btn-primary">View Profile</a>
+                    <h1 class="hero-title" data-i18n="hero.title">Professional Portfolio & CV</h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">Software Developer • Technical Professional • Continuous Learner</p>
+                    <p class="hero-description" data-i18n="hero.description">Showcasing professional experience, technical expertise, and ongoing professional development</p>
+                    <a href="#business-card" class="btn btn-primary" data-i18n="hero.button">View Profile</a>
                 </div>
             </div>
         </section>
@@ -46,7 +52,7 @@
         <!-- Business Card Section -->
         <section id="business-card" class="business-card-section">
             <div class="container">
-                <h2 class="section-title">Digital Business Card</h2>
+                <h2 class="section-title" data-i18n="businessCard.title">Digital Business Card</h2>
                 <div class="business-card">
                     <div class="card-content">
                         <div class="card-avatar">
@@ -54,9 +60,9 @@
                                 <span>Your Photo</span>
                             </div>
                         </div>
-                        <h3 class="card-name">Your Name</h3>
-                        <p class="card-title">Your Title</p>
-                        <p class="card-description">Dedicated software professional committed to continuous learning, technical excellence, and professional growth. Passionate about building innovative solutions and contributing to meaningful projects.</p>
+                        <h3 class="card-name" data-i18n="businessCard.name">Your Name</h3>
+                        <p class="card-title" data-i18n="businessCard.titleText">Your Title</p>
+                        <p class="card-description" data-i18n="businessCard.description">Dedicated software professional committed to continuous learning, technical excellence, and professional growth. Passionate about building innovative solutions and contributing to meaningful projects.</p>
                         <div class="card-contact">
                             <div class="contact-item">
                                 <span class="contact-icon">📧</span>
@@ -84,11 +90,11 @@
         <!-- CV Section -->
         <section id="cv" class="cv-section">
             <div class="container">
-                <h2 class="section-title">Curriculum Vitae</h2>
+                <h2 class="section-title" data-i18n="cv.title">Curriculum Vitae</h2>
                 <div class="cv-container">
                     <div class="cv-sidebar">
                         <div class="cv-section-block">
-                            <h3>Skills</h3>
+                            <h3 data-i18n="cv.skills">Skills</h3>
                             <ul class="skills-list">
                                 <li>JavaScript</li>
                                 <li>React</li>
@@ -99,14 +105,14 @@
                             </ul>
                         </div>
                         <div class="cv-section-block">
-                            <h3>Languages</h3>
+                            <h3 data-i18n="cv.languages">Languages</h3>
                             <ul class="languages-list">
                                 <li>English - Native</li>
                                 <li>Spanish - Fluent</li>
                             </ul>
                         </div>
                         <div class="cv-section-block">
-                            <h3>Education</h3>
+                            <h3 data-i18n="cv.education">Education</h3>
                             <div class="education-item">
                                 <h4>Degree Name</h4>
                                 <p>University Name</p>
@@ -116,7 +122,7 @@
                     </div>
                     <div class="cv-main">
                         <div class="cv-section-block">
-                            <h3>Professional Experience</h3>
+                            <h3 data-i18n="cv.experience">Professional Experience</h3>
                             <div class="experience-item">
                                 <h4>Job Title</h4>
                                 <p class="company">Company Name</p>
@@ -138,7 +144,7 @@
                             </div>
                         </div>
                         <div class="cv-section-block">
-                            <h3>Professional Development & Achievements</h3>
+                            <h3 data-i18n="cv.achievements">Professional Development & Achievements</h3>
                             <div class="achievement-item">
                                 <h4>Technical Project</h4>
                                 <p>Professional development project demonstrating technical skills and continuous learning in modern software development practices.</p>
@@ -151,7 +157,7 @@
                     </div>
                 </div>
                 <div class="cv-download">
-                    <a href="#" class="btn btn-secondary" download>Download CV (PDF)</a>
+                    <a href="#" class="btn btn-secondary" download data-i18n="cv.download">Download CV (PDF)</a>
                 </div>
             </div>
         </section>
@@ -159,8 +165,8 @@
         <!-- Projects & Links Section -->
         <section id="projects" class="projects-section">
             <div class="container">
-                <h2 class="section-title">Technical Projects & Professional Development</h2>
-                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto;">Projects developed as part of continuous professional development and technical skill enhancement</p>
+                <h2 class="section-title" data-i18n="projects.title">Technical Projects & Professional Development</h2>
+                <p class="projects-intro" style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto;" data-i18n="projects.intro">Projects developed as part of continuous professional development and technical skill enhancement</p>
                 <div class="projects-grid">
                     <div class="project-card">
                         <div class="project-icon">🚀</div>
@@ -204,8 +210,8 @@
         <!-- Applications & Tools Dashboard Section -->
         <section id="applications" class="applications-section">
             <div class="container">
-                <h2 class="section-title">Applications & Tools</h2>
-                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto;">Technical applications and tools developed as part of professional development and continuous learning initiatives</p>
+                <h2 class="section-title" data-i18n="applications.title">Applications & Tools</h2>
+                <p class="applications-intro" style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto;" data-i18n="applications.intro">Technical applications and tools developed as part of professional development and continuous learning initiatives</p>
                 <div class="applications-grid" id="applications-grid">
                     <!-- Applications will be dynamically added here -->
                     <div class="application-card">
@@ -223,9 +229,9 @@
         <!-- Contact Section -->
         <section id="contact" class="contact-section">
             <div class="container">
-                <h2 class="section-title">Get In Touch</h2>
+                <h2 class="section-title" data-i18n="contact.title">Get In Touch</h2>
                 <div class="contact-content">
-                    <p class="contact-description">Open to professional opportunities, technical discussions, and meaningful collaborations. Let's connect!</p>
+                    <p class="contact-description" data-i18n="contact.description">Open to professional opportunities, technical discussions, and meaningful collaborations. Let's connect!</p>
                     <div class="contact-methods">
                         <a href="mailto:your.email@example.com" class="contact-method">
                             <span class="method-icon">📧</span>
@@ -248,7 +254,7 @@
     <footer class="footer">
         <div class="container">
             <p>&copy; 2024 Mokhtar Al-Shubei. All rights reserved.</p>
-            <p class="footer-note">Professional portfolio showcasing technical expertise and continuous professional development</p>
+            <p class="footer-note" data-i18n="footer.note">Professional portfolio showcasing technical expertise and continuous professional development</p>
         </div>
     </footer>
 
