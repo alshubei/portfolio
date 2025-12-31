@@ -1,167 +1,66 @@
-# Personal Portfolio Website
+# Personal Portfolio
 
-A modern, responsive personal portfolio website featuring a digital business card, CV/resume section, and links to your projects, apps, and blogs.
+My online CV and professional portfolio. Hosted at mokhtar.al-shubei.com via Vercel.
 
-## Goals
+This is basically my digital business card - a place to showcase my work, experience, and the apps I've built. It's a simple static site (HTML/CSS/JS) that I can easily update and maintain.
 
-This website serves as my professional digital CV and will be hosted at **mokhtar.al-shubei.com** via Vercel. The primary goals are:
+## What's in here
 
-- **Professional Digital Presence**: Create a polished, professional online CV that represents my digital identity
-- **Accessibility**: Provide an easily accessible, shareable link to my professional profile
-- **Comprehensive Information**: Showcase my experience, skills, education, and projects in a well-organized format
-- **Modern Design**: Present information in a clean, modern interface that reflects professionalism
-- **Print-Ready**: Ensure the CV section is suitable for professional digital printing when needed
-- **SEO Optimization**: Make the portfolio discoverable and optimized for search engines
-- **Responsive Experience**: Ensure the site works seamlessly across all devices for maximum accessibility
-- **Professional Development Focus**: Frame all content around continuous learning, professional growth, and technical skill enhancement
-- **Applications Dashboard**: Provide a dedicated section to showcase technical applications and tools developed as part of professional development
+- Digital business card with contact info
+- Full CV section with experience, skills, education
+- Projects showcase
+- Applications dashboard for the tools/apps I've built
+- All responsive and works on mobile
 
-## Professional Presentation
+## Tech stack
 
-This portfolio is designed to be employer-friendly and emphasizes:
-- **Continuous Professional Development**: All projects and applications are framed as professional development and learning initiatives
-- **Technical Excellence**: Focus on showcasing technical skills and expertise
-- **Professional Growth**: Emphasis on continuous learning and skill enhancement
-- **Career-Focused**: Professional tone throughout, suitable for sharing with employers and professional networks
+Just vanilla HTML, CSS, and JavaScript. No frameworks, no build process, no dependencies. Kept it simple so it's fast and easy to maintain.
 
-## Features
+## Setup
 
-- 🎨 **Modern Design**: Clean, professional design with smooth animations
-- 📱 **Fully Responsive**: Works perfectly on desktop, tablet, and mobile devices
-- 💼 **Business Card**: Digital business card with contact information and social links
-- 📄 **CV Section**: Comprehensive curriculum vitae with experience, skills, and education
-- 🚀 **Projects Showcase**: Display links to your apps, blogs, and other projects
-- ⚡ **Fast & Lightweight**: Pure HTML, CSS, and JavaScript - no frameworks required
-- 🎯 **SEO Friendly**: Semantic HTML structure for better search engine visibility
+1. Clone the repo
+2. Open `index.html` in a browser
+3. Edit the content to match my info
 
-## Getting Started
+That's it. No npm install, no build steps, nothing fancy.
 
-### Prerequisites
+## Customization
 
-- A modern web browser (Chrome, Firefox, Safari, Edge)
-- A text editor (VS Code, Sublime Text, etc.)
-- Basic knowledge of HTML/CSS/JavaScript (for customization)
+Most of my content is in `index.html`. The styling is in `styles.css` using CSS variables, so I can easily change colors by updating the `:root` section.
 
-### Installation
+To add my photo, I just replace the avatar placeholder with an `<img>` tag pointing to my image file.
 
-1. Clone or download this repository
-2. Open `index.html` in your web browser
-3. Customize the content with your personal information
-
-## Customization Guide
-
-### 1. Update Personal Information
-
-Edit `index.html` and replace the placeholder content:
-
-- **Business Card Section**: Update name, title, description, contact info, and social links
-- **CV Section**: Add your work experience, skills, education, and achievements
-- **Projects Section**: Add links to your apps, blogs, and projects
-
-### 2. Customize Colors
-
-Edit `styles.css` and modify the CSS variables in the `:root` selector:
-
-```css
-:root {
-    --primary-color: #6366f1;      /* Main brand color */
-    --secondary-color: #8b5cf6;    /* Secondary color */
-    --text-primary: #1f2937;       /* Main text color */
-    /* ... other variables */
-}
-```
-
-### 3. Add Your Photo
-
-Replace the avatar placeholder:
-- Add an image file (e.g., `avatar.jpg`) to the project folder
-- Update the `.avatar-placeholder` in `index.html` to use an `<img>` tag
-
-### 4. Add CV PDF
-
-1. Create a PDF version of your CV
-2. Save it as `cv.pdf` in the project root
-3. Update the download link in the CV section:
-   ```html
-   <a href="cv.pdf" class="btn btn-secondary" download>Download CV (PDF)</a>
-   ```
-
-### 5. Update Project Links
-
-In the Projects section, replace the placeholder links with your actual:
-- Live demo URLs
-- GitHub repository links
-- App store links
-- Blog URLs
+For the CV PDF download, I add a `cv.pdf` file and update the link in the CV section.
 
 ## Deployment
 
-### GitHub Pages
+I'm using Vercel, but this can be deployed anywhere that serves static files:
+- Vercel (what I use)
+- Netlify
+- GitHub Pages
+- Cloudflare Pages
+- Any static hosting really
 
-1. Push your code to a GitHub repository
-2. Go to Settings → Pages
-3. Select your branch (usually `main` or `master`)
-4. Your site will be available at `https://yourusername.github.io/repository-name`
+Just point it at the `index.html` file and it's good to go.
 
-### Netlify
-
-1. Sign up for a free Netlify account
-2. Drag and drop your project folder to Netlify
-3. Your site will be live instantly with a custom URL
-
-### Vercel
-
-1. Sign up for a free Vercel account
-2. Import your GitHub repository
-3. Deploy with one click
-
-### Other Options
-
-- **GitHub Pages**: Free hosting for static sites
-- **Netlify**: Free tier with continuous deployment
-- **Vercel**: Free hosting with great performance
-- **Cloudflare Pages**: Free static site hosting
-- **AWS S3 + CloudFront**: Scalable hosting solution
-
-## File Structure
+## File structure
 
 ```
 personal-portfolio/
-├── index.html          # Main HTML file
-├── styles.css          # All styling
-├── script.js           # JavaScript functionality
-└── README.md          # This file
+├── index.html    # Main HTML
+├── styles.css    # All the styling
+├── script.js     # JS for smooth scrolling, mobile menu, etc.
+└── README.md     # This file
 ```
 
-## Browser Support
+Pretty straightforward.
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
+## Notes
 
-## Customization Tips
+The site is designed to be employer-friendly - everything is framed around professional development and continuous learning. Projects are presented as technical work and skill-building, not "side projects" that might raise eyebrows.
 
-1. **Add More Sections**: You can easily add new sections by copying the structure of existing ones
-2. **Add Animations**: The site uses CSS transitions - you can add more in `styles.css`
-3. **Add a Contact Form**: Consider adding a contact form using services like Formspree or Netlify Forms
-4. **Add Analytics**: Add Google Analytics or other tracking tools to monitor visitors
-5. **Optimize Images**: Compress images before adding them to improve load times
-
-## License
-
-This project is open source and available for personal and commercial use.
-
-## Contributing
-
-Feel free to fork this project and customize it for your own portfolio. If you make improvements that could benefit others, pull requests are welcome!
-
-## Support
-
-If you have questions or need help customizing your portfolio, feel free to open an issue or reach out.
+The applications section is set up as a dashboard where I can showcase the apps I build. It's ready to go, just needs the actual app links added.
 
 ---
 
-**Happy coding! 🚀**
-
+Built for my professional presence online. Feel free to fork and use it for your own.
