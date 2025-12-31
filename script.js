@@ -129,7 +129,8 @@ const translations = {
         'applications.intro': 'Technical applications and tools developed as part of professional development and continuous learning initiatives',
         'contact.title': 'Get In Touch',
         'contact.description': 'Open to professional opportunities, technical discussions, and meaningful collaborations. Let\'s connect!',
-        'footer.note': 'Professional portfolio showcasing technical expertise and continuous professional development'
+        'footer.note': 'Professional portfolio showcasing technical expertise and continuous professional development',
+        'wip.message': 'Work in progress - Content is being built. Check back soon!'
     },
     de: {
         'nav.brand': 'Professionelles Portfolio',
@@ -160,7 +161,8 @@ const translations = {
         'applications.intro': 'Technische Anwendungen und Tools, die im Rahmen beruflicher Entwicklung und kontinuierlicher Lerninitiativen entwickelt wurden',
         'contact.title': 'Kontakt aufnehmen',
         'contact.description': 'Offen für berufliche Möglichkeiten, technische Diskussionen und bedeutungsvolle Kooperationen. Lassen Sie uns in Kontakt treten!',
-        'footer.note': 'Professionelles Portfolio zur Präsentation technischer Expertise und kontinuierlicher beruflicher Entwicklung'
+        'footer.note': 'Professionelles Portfolio zur Präsentation technischer Expertise und kontinuierlicher beruflicher Entwicklung',
+        'wip.message': 'In Arbeit - Inhalte werden erstellt. Schauen Sie bald wieder vorbei!'
     }
 };
 
@@ -199,6 +201,24 @@ if (languageSwitcher) {
 
 // Initialize language on page load
 setLanguage(currentLang);
+
+// WIP Banner close functionality
+const wipBanner = document.getElementById('wip-banner');
+const wipClose = document.querySelector('.wip-close');
+
+if (wipClose && wipBanner) {
+    // Check if user has dismissed the banner before
+    const bannerDismissed = sessionStorage.getItem('wip-banner-dismissed');
+    
+    if (bannerDismissed) {
+        wipBanner.classList.add('hidden');
+    }
+    
+    wipClose.addEventListener('click', () => {
+        wipBanner.classList.add('hidden');
+        sessionStorage.setItem('wip-banner-dismissed', 'true');
+    });
+}
 
 // Console message
 console.log('%c👋 Welcome to my portfolio!', 'color: #6366f1; font-size: 20px; font-weight: bold;');
